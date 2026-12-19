@@ -18,15 +18,28 @@
 
 <br/>
 
-## 🛰️ Mission Log
+## 🛰️ Mission Manifest
 
-- 🎓 Computer Science undergrad at **NUST**, Islamabad — charting a course through backend services and AI-powered systems
-- 🪐 Currently building **ERIS**, an adaptive reading assistant for children with dyslexia — speech recognition + phoneme-level error analysis
-- 🧠 Orbiting **Claude API, Azure OpenAI, GPT-4o**, RAG pipelines, embeddings, fine-tuning, and agentic workflows
-- ⚙️ Ground control: **FastAPI · Node.js/Express · REST APIs · SQLAlchemy · MongoDB · MySQL**
-- 👾 AI Intern @ **Ascend Resolve** — researching parameter-efficient fine-tuning (SoRA, RRQR, Recycle LoRA)
-- 📡 Ask me about FastAPI, LLM/RAG pipelines, speech processing, or agentic AI systems
-- ⭐ Fun fact: I like turning messy real-world signals (speech, phishing kits, crime data) into something a model can actually learn from
+```yaml
+mission_manifest:
+  callsign: Rida Tayyab
+  role: Software Engineer · AI & LLM Systems · Speech & NLP
+  base: NUST, Islamabad, Pakistan
+  status: AI Intern @ Ascend Resolve
+  currently_building: ERIS — adaptive reading assistant for children with dyslexia
+  currently_exploring: parameter-efficient fine-tuning (SoRA, RRQR, Recycle LoRA)
+  license: open-to-opportunities
+```
+
+<br/>
+
+## 🪐 Flight History
+
+**AI Intern** · Ascend Resolve — *Islamabad* · `Aug 2026 – Present`
+Researching parameter-efficient fine-tuning of LLMs — SoRA, RRQR, and Recycle LoRA low-rank adaptation.
+
+**Full Stack Developer (Internship)** · Thinksoft — *Remote, USA* · `Jul 2025 – Oct 2025`
+Built high-throughput REST endpoints for model inference; cut API latency **20%** via optimized queries and async processing.
 
 <br/>
 
@@ -52,27 +65,103 @@
 
 ## 🚀 Featured Launches
 
-<div align="center">
+### 🗣️ ERIS — Adaptive Reading Assistant for Children with Dyslexia
+> Catching phonological slips a plain transcript would miss.
 
-<a href="https://github.com/Rida-Tayyab/Eris-AI-Assisted-Adaptive-Reading-Support-System-for-Children-with-Dyslexia">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rida-Tayyab&repo=Eris-AI-Assisted-Adaptive-Reading-Support-System-for-Children-with-Dyslexia&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/Rida-Tayyab/AncoraAI-Meeting-Intelligence-Agent">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rida-Tayyab&repo=AncoraAI-Meeting-Intelligence-Agent&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
+```
+  child's recording ──▶ [Whisper: word-level transcription]
+                                     │
+                                     ▼
+                     [Phoneme prediction + forced alignment]
+                                     │
+                                     ▼
+                [Reliability-weighted evidence fusion]
+                                     │
+                                     ▼
+          error report → substitutions · omissions · hesitations
+```
+
+**Highlights**
+- Speech-analysis pipeline fusing word-level transcription with phoneme-level evidence
+- Reliability-based fusion separates genuine pronunciation errors from ASR/alignment noise
+
+**Stack**: `Python` `FastAPI` `Whisper` `Forced Alignment` `Phoneme Prediction`
+**Code**: [GitHub →](https://github.com/Rida-Tayyab/Eris-AI-Assisted-Adaptive-Reading-Support-System-for-Children-with-Dyslexia)
+
 <br/>
-<a href="https://github.com/Rida-Tayyab/DNA-phishing-Kit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rida-Tayyab&repo=DNA-phishing-Kit&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
-<a href="https://github.com/Rida-Tayyab/TonePilot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rida-Tayyab&repo=TonePilot&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</a>
 
-</div>
+### 🤖 Agentic Meeting Intelligence Platform
+> Grounding action items in what was *said* and what was *on screen*.
 
-> 🛡️ **Phishing Kit DNA Fingerprinter** classifies phishing kits by criminal toolkit family using 439-dim hybrid fingerprints indexed in FAISS — **88% top-1 accuracy** across 6,831 kits. [Live demo →](https://github.com/Rida-Tayyab/DNA-phishing-Kit)
->
-> 🚔 **London Crime Predictive Intelligence** forecasts crime risk over **10M+ records** with XGBoost + Dask, deployed live on Streamlit, **91% classification accuracy**.
+```
+   audio ─┐                                                 ┌─▶ cross-meeting
+          ├─▶ [Whisper transcription] ─┐                    │   memory (hybrid
+  screen  ┘                            ├─▶ [unified         │   retrieval +
+  share ──▶ [OpenCV scene-change]      │   timestamped      ├─▶ GPT-4o
+            + [Azure AI Vision OCR] ───┘   timeline]        │   classification)
+                                                             └─▶ FastAPI + SQLAlchemy
+                                                                 → grounded Q&A, citations
+```
+
+**Highlights**
+- Visual grounding layer merges de-duplicated screen-share frames with OCR + transcription into one timeline
+- Hybrid retrieval (embeddings + GPT-4o classification) tracks evolving threads across meetings
+- Query endpoint validates citations to prevent hallucinated evidence
+
+**Stack**: `Python` `Whisper` `OpenCV` `Azure AI Vision` `Azure OpenAI` `FastAPI` `SQLAlchemy`
+**Code**: [GitHub →](https://github.com/Rida-Tayyab/AncoraAI-Meeting-Intelligence-Agent)
+
+<br/>
+
+### 🛡️ Phishing Kit DNA Fingerprinter
+> Fingerprinting criminal toolkits down to the family.
+
+```
+ kit behavior ──▶ [55 engineered features] ───┐
+                                                ├─▶ [439-dim hybrid fingerprint] ─▶ [FAISS ANN index] ─▶ toolkit family
+ kit source ────▶ [sentence-transformer embed] ┘
+```
+
+**Highlights**
+- **88.0%** top-1 accuracy across 6,831 kits (2,714 families); high-confidence predictions hit **86.2%**
+- Fixed an L2-normalization bug (raw vectors ~17,000 vs. text embeddings ~1.0) for a **+5pt** accuracy gain
+- Surfaced 421 kit families / 1,955 exact clones via zero-distance FAISS matches
+- Shipped end to end: FastAPI on Railway + React/UMAP dashboard on Vercel
+
+**Stack**: `Python` `FastAPI` `React` `FAISS` `sentence-transformers` `UMAP`
+**Code**: [GitHub →](https://github.com/Rida-Tayyab/DNA-phishing-Kit)
+
+<br/>
+
+### 🚔 London Crime Predictive Intelligence
+> Turning 10M+ incident records into a risk map.
+
+```
+  10M+ records ─▶ [Dask preprocessing] ─▶ [group-based train/val/test split]
+                                                       │
+                                                       ▼
+                                  [XGBoost · Random Forest]
+                                                       │
+                                                       ▼
+                                   risk map → Streamlit (live)
+```
+
+**Highlights**
+- **91%** classification accuracy (XGBoost), **R² ≈ 0.89** (Random Forest regression)
+- Group-based splits prevent spatial data leakage across 10M+ records
+
+**Stack**: `Python` `scikit-learn` `XGBoost` `Random Forest` `Dask` `Pandas` `Streamlit`
+
+<br/>
+
+## 🧭 Core Expertise vs. 🔭 Currently Exploring
+
+| 🧭 Core Expertise | 🔭 Currently Exploring |
+|---|---|
+| FastAPI backends & REST APIs | Parameter-efficient fine-tuning (SoRA, RRQR, Recycle LoRA) |
+| RAG pipelines & agentic LLM workflows | Cross-meeting memory / long-horizon agent state |
+| Speech recognition & phoneme-level analysis | Reliability-calibrated evidence fusion |
+| Vector search (FAISS, sentence-transformers) | Production-grade hallucination guardrails |
 
 <br/>
 
